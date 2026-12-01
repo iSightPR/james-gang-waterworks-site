@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jamesgangwaterworks.com/sitemap.xml
