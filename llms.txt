@@ -9,6 +9,8 @@ Phone: (520) 414-9229
 Email: jamesgangwaterworks@gmail.com
 For emergency plumbing concerns, call Trent directly to confirm availability.
 
+To arrange a visit, call or email Trent directly. The homepage inquiry form prepares a draft on your device using your name, email, phone, inquiry type, message and optional project city. Review the draft and send it through your email app, or copy it into an email to Trent.
+
 ## Services
 
 Leak detection and repair; clogged drains and drain cleaning; sewer-line inspection and repair; slab leaks; hydro jetting; water-heater installation and repair; tankless water heaters; water-line services; water-filtration installation; toilets; faucets; pipes; garbage disposals; showers and bathtubs; gas lines; sump pumps; inspections; backflow testing; plumbing for bathroom remodels and new construction.
@@ -37,6 +39,15 @@ A: Clogged drains and drain cleaning, sewer-line inspection and repair, and hydr
 Q: What should I share when contacting Trent?
 A: Share your exact location to confirm coverage and availability, describe what is going on, and leave your email and phone so Trent has a way to get back to you. For an emergency plumbing concern, call Trent directly to confirm availability.
 
+Q: How do I request a plumbing estimate?
+A: Call Trent at (520) 414-9229 or email jamesgangwaterworks@gmail.com. Include your city or ZIP code and a description of the work. If you’re replacing a fixture, share the model number if you have it.
+
+Q: Does the inquiry form send my message to Trent?
+A: No. The form prepares an email draft on your device. Review it, then select “Open email app” and send the email from there. You can also copy the draft and email Trent directly.
+
+Q: What should I have ready for a shower installation in Mesa?
+A: Start with a photo of the bathroom and a description of what you want to change. If you’ve chosen a shower base, share the model and drain location so Trent can compare them with your current layout.
+
 ## Existing subpage FAQs
 
 The Mesa page covers details to have ready and confirming coverage outside Mesa.
@@ -51,9 +62,20 @@ Google Business Profile: https://www.google.com/maps/place/?q=place_id:ChIJxbS_G
 
 https://jamesgangwaterworks.com/
 https://jamesgangwaterworks.com/contact/
+https://jamesgangwaterworks.com/service-areas/ahwatukee-az/
+https://jamesgangwaterworks.com/service-areas/apache-junction-az/
+https://jamesgangwaterworks.com/service-areas/avondale-az/
 https://jamesgangwaterworks.com/service-areas/casa-grande-az/
+https://jamesgangwaterworks.com/service-areas/fountain-hills-az/
+https://jamesgangwaterworks.com/service-areas/glendale-az/
 https://jamesgangwaterworks.com/service-areas/mesa-az/
 https://jamesgangwaterworks.com/service-areas/paradise-valley-az/
+https://jamesgangwaterworks.com/service-areas/phoenix-az/
+https://jamesgangwaterworks.com/service-areas/tolleson-az/
 https://jamesgangwaterworks.com/services/drain-cleaning/
+https://jamesgangwaterworks.com/services/gas-line-installation-repair/
+https://jamesgangwaterworks.com/services/hydro-jetting/
+https://jamesgangwaterworks.com/services/leak-detection-repair/
 https://jamesgangwaterworks.com/services/shower-bathtub-installationrepair/
+https://jamesgangwaterworks.com/services/sump-pump-installation-repair/
 https://jamesgangwaterworks.com/services/water-heater-installation-repair/
