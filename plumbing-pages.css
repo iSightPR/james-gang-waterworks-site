@@ -18,3 +18,11 @@ section { margin-top: 2.5rem; border-top: 1px solid #514255; padding-top: .8rem;
 article { flex: 1 1 16rem; padding: 1rem 1.25rem; background: #271e31; }
 footer { padding: 1rem 0 2rem; border-top: 1px solid #514255; }
 .related { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+
+.recent-job { margin-top: 2.5rem; display: grid; gap: 1.5rem; align-items: start; }
+.recent-job img { display: block; width: 100%; height: auto; }
+.recent-job h2 { margin: 0; }
+.recent-job .job-details { margin-top: 0; color: #ffd8b5; }
+@media (min-width: 48rem) {
+  .recent-job { grid-template-columns: 2fr 3fr; padding: 1.75rem; }
+}
