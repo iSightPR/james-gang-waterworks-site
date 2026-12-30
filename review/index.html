@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Leave a Google Review | James Gang Waterworks</title>
+  <link rel="icon" href="/james-gang-waterworks/supplied-logo-light-outline.png">
+  <link rel="stylesheet" href="/plumbing-pages.css">
+  <link rel="stylesheet" href="/mobile-call.css">
+  <script defer src="/mobile-call.js"></script>
+  <style>
+    body { text-align: center; }
+    main { padding-block: 1.5rem; }
+    h1 { margin-inline: auto; font-size: clamp(2rem, 5vw, 3.5rem); max-width: 22ch; }
+    p { margin-inline: auto; }
+    .button { display: inline-block; font-size: 1.2rem; padding: .85rem 1.6rem; }
+    main img { display: block; margin: 1.25rem auto; max-width: 100%; height: auto; }
+    small { display: block; margin-top: .75rem; }
+  </style>
+</head>
+<body>
+  <header><a href="/"><img src="/james-gang-waterworks/supplied-logo-light-outline.png" alt="James Gang Waterworks home" width="1254" height="1254"></a></header>
+  <main>
+    <h1>Thank you for choosing James Gang Waterworks!</h1>
+    <p>Would you share your experience with Trent in a Google review?</p>
+    <a class="button review-button" href="https://search.google.com/local/writereview?placeid=ChIJxbS_GU9G6aMRsKuJ8E5mXmQ">Leave a Google Review</a>
+    <small hidden>Taking you to Google in a few seconds…</small>
+    <noscript><p><a href="https://search.google.com/local/writereview?placeid=ChIJxbS_GU9G6aMRsKuJ8E5mXmQ">Open the Google review page</a></p></noscript>
+    <img src="/review/review-qr.png" width="225" height="225" alt="QR code to leave James Gang Waterworks a Google review">
+  </main>
+  <footer><a href="https://search.google.com/local/writereview?placeid=ChIJxbS_GU9G6aMRsKuJ8E5mXmQ">Leave a Google Review</a></footer>
+  <script>
+    document.querySelector("small").hidden = false;
+    setTimeout(() => location.replace(document.querySelector(".review-button").href), 5000);
+  </script>
+</body>
+</html>

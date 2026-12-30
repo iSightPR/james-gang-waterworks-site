@@ -1,0 +1,29 @@
+.mobile-call { display: none; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
+  .mobile-call {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    position: fixed;
+    z-index: 30;
+    bottom: calc(1rem + env(safe-area-inset-bottom));
+    right: calc(1rem + env(safe-area-inset-right));
+    box-sizing: border-box;
+    max-width: calc(100% - 2rem - env(safe-area-inset-left) - env(safe-area-inset-right));
+    padding: .8rem 1.15rem;
+    border-radius: 3rem;
+    background: #ffd8b5;
+    color: #211521;
+    box-shadow: 0 3px 16px #0004;
+    font: 700 1rem/1.4 system-ui, sans-serif;
+    text-decoration: none;
+  }
+  #root ~ .mobile-call {
+    font-family: Inter, Arial, sans-serif;
+    background: #bba0ed;
+    color: #21132f;
+  }
+  .mobile-call:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+}
